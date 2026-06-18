@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deposit Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Deposit Calculator</h1>
+
+        <div class="input-group">
+            <label>
+                Interest Rate: <span id="interestValue">5</span>%
+            </label>
+            <input type="range" id="interest" min="1" max="20" value="5">
+        </div>
+
+        <div class="input-group">
+            <label>
+                Amount: ₹<span id="amountValue">50000</span>
+            </label>
+            <input type="range" id="amount" min="1000" max="1000000" step="1000" value="50000">
+        </div>
+
+        <div class="input-group">
+            <label>
+                Duration: <span id="durationValue">5</span> Years
+            </label>
+            <input type="range" id="duration" min="1" max="30" value="5">
+        </div>
+
+        <button onclick="calculateDeposit()">Calculate</button>
+
+        <div id="result">
+            Result will appear here...
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
